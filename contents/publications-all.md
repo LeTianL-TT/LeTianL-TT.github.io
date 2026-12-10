@@ -1,3 +1,12 @@
+- ![Overview of Relational Motion Ownership](contents/paper_fig/aaai2027.png)
+
+  `AAAI 2027` `CCF-A` `Poster`
+
+  **Who Owns the Overlap? Relational Motion Ownership for Occlusion-Aware Compositional Motion Customization**
+
+  Gongbo Cheng, Jiayao Tan, **Tianle Liu**, Fuyuan Hu, Fan Lyu
+
+
 - [![Dynamic Alignment Graph Regularization framework](contents/paper_fig/cvpr2026.png)](https://openaccess.thecvf.com/content/CVPR2026/papers/Tan_Towards_Dynamic_Modality_Alignment_in_Multimodal_Continual_Learning_CVPR_2026_paper.pdf)
 
   `CVPR 2026` `CCF-A` `Poster`
